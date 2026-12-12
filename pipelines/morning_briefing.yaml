@@ -1,0 +1,11 @@
+name: morning_briefing
+description: Checks current time, system status, and saved facts, then gives a quick briefing.
+steps:
+  - tool: get_current_time
+  - tool: get_system_info
+  - tool: recall_facts
+  - prompt: |
+      Give a brief, friendly morning briefing using these details:
+      Time: {step_1}
+      System: {step_2}
+      Saved facts: {step_3}

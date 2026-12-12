@@ -1,0 +1,4 @@
+name: system_check
+description: Checks OS, Python version, and free disk space.
+steps:
+  - tool: get_system_info

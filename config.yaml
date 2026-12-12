@@ -1,0 +1,31 @@
+assistant:
+  name: "Nova"
+  user_name: "Tony"
+  personality: "helpful, concise, warm, and proactive"
+
+brain:
+  # Primary provider when online: "openai", "gemini", "groq", "ollama", or "mock"
+  provider: "openai"
+  model: "gpt-5.6-luna"
+  # Automatic offline fallback when primary provider is unreachable or unconfigured
+  fallback_provider: "ollama"
+  fallback_model: "qwen2.5:3b"
+  ollama_url: "http://localhost:11434"
+  max_history_messages: 20
+
+# Ready for Phase 2 (Mouth - Piper TTS)
+voice:
+  engine: "piper"
+  name: "en_US-lessac-medium"
+  speed: 1.0
+
+# Ready for Phase 3 (Ear - Wake word & STT)
+ear:
+  wake_word: "hey nova"
+  stt_model: "tiny"
+
+memory:
+  db_path: "data/assistant.db"
+
+pipelines:
+  directory: "pipelines"
